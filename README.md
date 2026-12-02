@@ -1,10 +1,10 @@
 JSON-RPC Client
 ===============
-![GitHub](https://img.shields.io/github/license/osslabz/json-rpc-client)
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/osslabz/json-rpc-client/build-on-push.yml?branch=dev&label=build&logo=git)
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/osslabz/json-rpc-client/release.yml?branch=dev&label=perform-release&logo=semanticrelease)
+[![License](https://img.shields.io/github/license/osslabz/json-rpc-client)](LICENSE)
+[![Build](https://img.shields.io/github/actions/workflow/status/osslabz/json-rpc-client/build-on-push.yml?branch=dev&label=build&logo=git)](https://github.com/osslabz/json-rpc-client/actions/workflows/build-on-push.yml)
+[![Release](https://img.shields.io/github/actions/workflow/status/osslabz/json-rpc-client/release.yml?branch=dev&label=release&logo=semanticrelease)](https://github.com/osslabz/json-rpc-client/actions/workflows/release.yml)
 [![Reproducible Builds](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/jvm-repo-rebuild/reproducible-central/master/content/net/osslabz/json-rpc-client/badge.json)](https://github.com/jvm-repo-rebuild/reproducible-central/blob/master/content/net/osslabz/json-rpc-client/README.md)
-[![Maven Central](https://img.shields.io/maven-central/v/net.osslabz/json-rpc-client?label=Maven%20Central)](https://search.maven.org/artifact/net.osslabz/json-rpc-client)
+[![Maven Central](https://img.shields.io/maven-central/v/net.osslabz/json-rpc-client?label=Maven%20Central)](https://central.sonatype.com/artifact/net.osslabz/json-rpc-client)
 
 One author, four releases on Maven Central since March 2025, used by one other project of mine. Thirty tests, most
 of them against an in-repo mock server, cover reconnects, timeouts and malformed responses, but the API is 0.x and can still
