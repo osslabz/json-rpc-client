@@ -7,7 +7,7 @@
     <version>0.0.9-SNAPSHOT</version>
 
     <name>${project.groupId}:${project.artifactId}</name>
-    <description>Provides a basic JSON-RPC client.</description>
+    <description>JSON-RPC client over TCP with reconnects and call timeouts.</description>
     <url>https://github.com/osslabz/json-rpc-client</url>
 
     <properties>
