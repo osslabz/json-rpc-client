@@ -56,3 +56,7 @@ try (JsonRpcTcpClient client = new JsonRpcTcpClient("localhost", 50001)) {
 `call` blocks until the response arrives or the call timeout (30 seconds by default) passes, then throws
 `JsonRpcException`. Pass a `Duration` as the third constructor argument to change it. `callAsync` returns a
 `CompletableFuture<JsonNode>` instead.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
